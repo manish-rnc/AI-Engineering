@@ -21,13 +21,13 @@ Machine Learning
 
 Deep Learning
 
-NLP before transformers & other advanced topics 
+NLP, Transformers & other advanced topics 
 
 ______________________________________________________________________________________
 
 ## Applied AI 
 
-Transformers, LLMs and Generative AI 
+LLMs and Generative AI 
 
 Embeddings, Vector Search, RAG, Evals   
 
