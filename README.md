@@ -15,7 +15,7 @@ ________________________________________________________________________________
 
 ## Traditional AI 
 
-Fundamentals of AI and Data Science, differences, history  
+Fundamentals of AI and Data Science, history, differences    
 
 Machine Learning
 
