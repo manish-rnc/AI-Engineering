@@ -6,9 +6,9 @@ Python Programming, its libraries & frameworks
 FastAPI for backend
 
 Mathematics for Machine Learning
-Linear Algebra
-Statistics & Probability
-Calculus
+- Linear Algebra
+- Statistics & Probability
+- Calculus
 
 Other Basic Stuffs - scripting and automation, web scraping, data analysis etc 
 
