@@ -3,6 +3,7 @@
 ## Prerequisites 
 
 Python Programming, its libraries & frameworks 
+
 FastAPI for backend
 
 Mathematics for Machine Learning
