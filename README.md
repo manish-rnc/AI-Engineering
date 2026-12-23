@@ -2,9 +2,7 @@
 
 ## Prerequisites 
 
-Python Programming, its libraries & frameworks 
-
-FastAPI for backend
+Python Programming, its libraries & frameworks, FastAPI for backend 
 
 Mathematics for Machine Learning
 - Linear Algebra
