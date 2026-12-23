@@ -13,7 +13,7 @@ Other Basic Stuffs - scripting and automation, web scraping, data analysis etc
 
 -----------------------------------------------------------------------------------------------------------
 
-## Classical AI 
+## Traditional AI 
 
 Fundamentals of AI and Data Science, differences, history  
 
